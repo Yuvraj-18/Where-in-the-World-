@@ -9,7 +9,7 @@ The application provides an interactive interface to search, filter, and explore
 <br>
 
 ### 🚀 Live Demo : 
-[http://localhost:1234/]
+http://localhost:1234/
 
 <br>
 
